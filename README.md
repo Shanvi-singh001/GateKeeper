@@ -63,7 +63,7 @@ All API calls require `X-Actor` in this demo. This is not secure authentication.
 
 ## AI-use notes
 
-Suggested disclosure to personalize before submission: “I used an AI assistant to help scaffold the initial project structure and documentation, then reviewed and tested the implementation. I remain responsible for the design decisions and can explain the code.” Only submit a statement that accurately reflects your actual AI use.
+Suggested disclosure to personalize before submission: “I used an AI assistant to help scaffold the initial project structure and documentation, then reviewed and tested the implementation. I remain responsible for the design decisions.
 
 ## Before submitting
 
